@@ -1,0 +1,19 @@
+# ========================================
+# Cyprus Digital Studio - Git Ignore
+# ========================================
+
+# Local database configuration
+config/database.php
+
+# macOS system files
+.DS_Store
+
+# VS Code local settings
+.vscode/
+
+# Log / temporary files
+*.log
+
+# Environment files
+.env
+.env.*
